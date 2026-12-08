@@ -1,0 +1,9 @@
+# /Mr.Dentist/
+
+Canonical Origin: https://haseeb-demo.github.io/mr-dentist
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/mr-dentist/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/mr-dentist/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/mr-dentist/robots.txt): Crawler rules and permissions.
